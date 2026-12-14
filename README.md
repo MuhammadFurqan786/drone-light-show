@@ -2,6 +2,8 @@
 
 Turn any photo into a night-sky drone light show, in one HTML file. Drones lift off a city skyline, gather into a turning globe of lights, then melt into a portrait of whoever is in the picture.
 
+**[Run it live &rarr;](https://muhammadfurqan786.github.io/drone-light-show/)**
+
 No build step, no dependencies, no server. Open `index.html` and it runs.
 
 ![The portrait formation](screenshots/03-portrait.jpg)
@@ -22,7 +24,7 @@ No build step, no dependencies, no server. Open `index.html` and it runs.
 
 ## Using it
 
-Open `index.html` in any modern browser.
+[Open the live page](https://muhammadfurqan786.github.io/drone-light-show/), or download `index.html` and open it in any modern browser.
 
 - **Choose photo** — or drag an image onto the page, or paste one from the clipboard
 - **Replay** — run the whole show again from lift-off
